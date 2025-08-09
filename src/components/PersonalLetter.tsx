@@ -12,7 +12,9 @@ const PersonalLetter = () => {
 
   const letterContent = `My Dearest Srimita,
 
-As I sit here writing this letter on the eve of your 22nd birthday, my heart is overflowing with so much love and gratitude that words feel almost inadequate to express what you mean to me.
+As I sit here writing this letter on the eve of your 22nd birthday, my heart is overflowing with so much love and longing. It breaks me a little to know that I can’t be there beside you, holding your hand, looking into your eyes, and wishing you in person the way I’ve dreamed of. 
+
+More than anything today, I wish I could be by your side—to see that beautiful birthday smile, to hear your laughter fill the room, and to wrap you in the tightest hug as I whisper, "Happy Birthday, my love." 
 
 From the moment you walked into my life, everything changed. You brought light into corners of my world I didn't even know were dark. Your laugh became my favorite song, your smile my daily sunshine, and your love the foundation upon which I've built my dreams.
 
@@ -20,12 +22,13 @@ Watching you grow, chase your dreams, and face life with such grace and determin
 
 Your kindness touches every life you encounter. The way you remember small details about people, how you always know the right thing to say when someone is hurting, and your ability to find joy in the simplest moments – these are just a few of the countless reasons why loving you feels like the most natural thing in the world.
 
-As you step into this new year of your life, I want you to know that I'll be right here beside you, cheering you on, supporting your dreams, and loving you more with each passing day. Together, there's nothing we can't accomplish.
+As you step into this new year of your life, I want you to know that even though I can't be there physically, I am with you in every heartbeat, every thought, every breath. I'm cheering you on from afar, loving you harder with each second that passes, and dreaming of the day we’ll celebrate these moments together.
 
-Happy 22nd Birthday, my beautiful Srimita. Thank you for being exactly who you are – perfect in every imperfect way.
+Happy 22nd Birthday, my beautiful Srimita. I miss you more than words can say, and I love you more than you’ll ever know. Until I can be there with you, hold this letter close—it carries all the love I’m dying to give you in person.
 
 Forever and always,
 Your devoted love ❤️`;
+
 
   useEffect(() => {
     if (isInView && currentIndex < letterContent.length) {

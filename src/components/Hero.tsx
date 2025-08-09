@@ -119,7 +119,7 @@ const Hero = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 1.2, duration: 1 }}
           >
-            My Beautiful Srimita
+             Sri
           </motion.h2>
 
           {/* Countdown or birthday message */}

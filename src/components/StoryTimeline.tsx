@@ -16,47 +16,39 @@ const StoryTimeline = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
-  const timelineEvents: TimelineEvent[] = [
-    {
-      id: 1,
-      date: "March 15, 2023",
-      title: "The Day We Met",
-      description: "That magical moment when our eyes first met and everything changed. I knew there was something special about you from the very first smile.",
-      icon: Heart,
-      imageUrl: "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-    },
-    {
-      id: 2,
-      date: "April 2, 2023",
-      title: "Our First Coffee",
-      description: "Three hours felt like three minutes. We talked about everything and nothing, and I realized I could listen to your voice forever.",
-      icon: Coffee,
-      imageUrl: "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-    },
-    {
-      id: 3,
-      date: "May 20, 2023",
-      title: "First Adventure Together",
-      description: "Our spontaneous trip to the hills. You laughed so freely, and I fell for you even more watching you discover the world with such joy.",
-      icon: Plane,
-      imageUrl: "https://images.pexels.com/photos/1172207/pexels-photo-1172207.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-    },
-    {
-      id: 4,
-      date: "July 14, 2023",
-      title: "That Perfect Evening",
-      description: "Watching the sunset together, your head on my shoulder. Time stood still, and I knew I wanted to share every sunset with you for the rest of my life.",
-      icon: Camera,
-      imageUrl: "https://images.pexels.com/photos/556666/pexels-photo-556666.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-    },
-    {
-      id: 5,
-      date: "December 25, 2023",
-      title: "Our First Christmas",
-      description: "Creating new traditions together. Your excitement over the smallest gifts reminded me that the greatest present was having you in my life.",
-      icon: Heart,
-      imageUrl: "https://images.pexels.com/photos/1708604/pexels-photo-1708604.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-    }
+ const timelineEvents: TimelineEvent[] = [
+  {
+    id: 1,
+    date: "",
+    title: "The moment I knew you were the one 💖",
+    description: "From the very first smile, my heart whispered, ‘It’s you.’ I didn’t know what forever felt like until I met you.",
+    icon: Heart,
+    imageUrl: "./src/photos/1.jpg"
+  },
+  {
+    id: 2,
+    date: "",
+    title: "Love brewed over coffee ☕",
+    description: "Every shared laugh, every stolen glance across the table—those little moments became the big things. You warm my heart like my favorite cup.",
+    icon: Coffee,
+    imageUrl: "./src/photos/2.jpg"
+  },
+  {
+    id: 3,
+    date: "",
+    title: "Wings of love took flight ✈️",
+    description: "Every journey with you feels like an adventure. No matter the destination, if you're with me, I’m already home.",
+    icon: Plane,
+    imageUrl: "./src/photos/3.jpg"
+  },
+  {
+    id: 4,
+    date: "",
+    title: "Snapshots of forever 📸",
+    description: "Behind every photo lies a memory I never want to forget. With you, every moment is worth capturing—because you are my favorite view.",
+    icon: Camera,
+    imageUrl: "./src/photos/4.jpg"
+  }
   ];
 
   return (

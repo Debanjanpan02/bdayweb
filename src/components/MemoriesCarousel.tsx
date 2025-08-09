@@ -19,51 +19,39 @@ const MemoriesCarousel = () => {
   const memories: Memory[] = [
     {
       id: 1,
-      imageUrl: "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      caption: "Our first adventure together",
-      date: "March 2023"
+      imageUrl: "./src/photos/11.jpg",
+      caption: "💕💕💕💕💕",
+      date: ""
     },
     {
       id: 2,
-      imageUrl: "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      caption: "Coffee dates and deep conversations",
-      date: "April 2023"
-    },
-    {
-      id: 3,
-      imageUrl: "https://images.pexels.com/photos/556666/pexels-photo-556666.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      caption: "Sunset moments that took our breath away",
-      date: "May 2023"
+      imageUrl: "./src/photos/12.jpg",
+      caption: "💕💕💕💕💕",
+      date: ""
     },
     {
       id: 4,
-      imageUrl: "https://images.pexels.com/photos/1172207/pexels-photo-1172207.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      caption: "Mountain peaks and shared dreams",
-      date: "June 2023"
+      imageUrl: "./src/photos/6.jpg",
+      caption: "💕💕💕💕💕",
+      date: ""
     },
     {
       id: 5,
-      imageUrl: "https://images.pexels.com/photos/1708604/pexels-photo-1708604.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      caption: "Cozy evenings and warm embraces",
-      date: "July 2023"
-    },
-    {
-      id: 6,
-      imageUrl: "https://images.pexels.com/photos/1024614/pexels-photo-1024614.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      caption: "Dancing like nobody's watching",
-      date: "August 2023"
+      imageUrl: "./src/photos/7.jpg",
+      caption: "💕💕💕💕💕",
+      date: ""
     },
     {
       id: 7,
-      imageUrl: "https://images.pexels.com/photos/775203/pexels-photo-775203.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      caption: "Beach walks and endless talks",
-      date: "September 2023"
+      imageUrl: "./src/photos/9.jpg",
+      caption: "💕💕💕💕💕",
+      date: ""
     },
     {
       id: 8,
-      imageUrl: "https://images.pexels.com/photos/1520760/pexels-photo-1520760.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      caption: "Autumn leaves and new beginnings",
-      date: "October 2023"
+      imageUrl: "./src/photos/10.jpg",
+      caption: "💕💕💕💕💕",
+      date: ""
     }
   ];
 

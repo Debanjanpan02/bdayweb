@@ -12,16 +12,16 @@ const TreasureHunt = () => {
 
   const questions = [
     {
-      question: "Where did we have our first coffee together?",
-      answer: "cafe mocha", // Accept variations
-      hint: "Think about that cozy little place with the amazing pastries...",
-      successMessage: "Yes! That magical afternoon when 3 hours felt like 3 minutes ☕"
+      question: "Where did i saw you for the first time ?",
+      answer: "Meudipur High school", // Accept variations
+      hint: "in a exam center",
+      successMessage: "Yes!"
     },
     {
-      question: "What's my favorite thing about your smile?",
-      answer: "dimples", // Accept variations like "dimple"
-      hint: "It's something that appears on your cheeks...",
-      successMessage: "Those adorable dimples that make my heart skip every time! 😊"
+      question: "What's my favorite part of your body?",
+      answer: "eye", // Accept variations like "dimple"
+      hint: "preasent in your face......",
+      successMessage: "💕💕💕💕💕"
     },
     {
       question: "Complete this: 'You are my greatest...'",
