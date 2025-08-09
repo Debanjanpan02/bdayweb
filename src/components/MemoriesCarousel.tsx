@@ -2,6 +2,14 @@ import React, { useState, useEffect } from 'react';
 import { motion, useInView, AnimatePresence } from 'framer-motion';
 import { useRef } from 'react';
 import { ChevronLeft, ChevronRight, Camera } from 'lucide-react';
+import photo11 from '../photos/11.jpg';
+import photo12 from '../photos/12.jpg';
+import photo6 from '../photos/6.jpg';
+import photo7 from '../photos/7.jpg';
+import photo9 from '../photos/9.jpg';
+import photo10 from '../photos/10.jpg';
+
+
 
 interface Memory {
   id: number;
@@ -17,43 +25,43 @@ const MemoriesCarousel = () => {
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
 
   const memories: Memory[] = [
-    {
-      id: 1,
-      imageUrl: "./src/photos/11.jpg",
-      caption: "💕💕💕💕💕",
-      date: ""
-    },
-    {
-      id: 2,
-      imageUrl: "./src/photos/12.jpg",
-      caption: "💕💕💕💕💕",
-      date: ""
-    },
-    {
-      id: 4,
-      imageUrl: "./src/photos/6.jpg",
-      caption: "💕💕💕💕💕",
-      date: ""
-    },
-    {
-      id: 5,
-      imageUrl: "./src/photos/7.jpg",
-      caption: "💕💕💕💕💕",
-      date: ""
-    },
-    {
-      id: 7,
-      imageUrl: "./src/photos/9.jpg",
-      caption: "💕💕💕💕💕",
-      date: ""
-    },
-    {
-      id: 8,
-      imageUrl: "./src/photos/10.jpg",
-      caption: "💕💕💕💕💕",
-      date: ""
-    }
-  ];
+  {
+    id: 1,
+    imageUrl: photo11,
+    caption: "💕💕💕💕💕",
+    date: ""
+  },
+  {
+    id: 2,
+    imageUrl: photo12,
+    caption: "💕💕💕💕💕",
+    date: ""
+  },
+  {
+    id: 4,
+    imageUrl: photo6,
+    caption: "💕💕💕💕💕",
+    date: ""
+  },
+  {
+    id: 5,
+    imageUrl: photo7,
+    caption: "💕💕💕💕💕",
+    date: ""
+  },
+  {
+    id: 7,
+    imageUrl: photo9,
+    caption: "💕💕💕💕💕",
+    date: ""
+  },
+  {
+    id: 8,
+    imageUrl: photo10,
+    caption: "💕💕💕💕💕",
+    date: ""
+  }
+];
 
   useEffect(() => {
     if (!isAutoPlaying) return;

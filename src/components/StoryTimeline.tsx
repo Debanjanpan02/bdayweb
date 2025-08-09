@@ -2,6 +2,10 @@ import React from 'react';
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { Calendar, Heart, Coffee, Camera, Plane } from 'lucide-react';
+import photo1 from '../photos/1.jpg';
+import photo2 from '../photos/2.jpg';
+import photo3 from '../photos/3.jpg';
+import photo4 from '../photos/4.jpg';
 
 interface TimelineEvent {
   id: number;
@@ -23,7 +27,7 @@ const StoryTimeline = () => {
     title: "The moment I knew you were the one 💖",
     description: "From the very first smile, my heart whispered, ‘It’s you.’ I didn’t know what forever felt like until I met you.",
     icon: Heart,
-    imageUrl: "./src/photos/1.jpg"
+    imageUrl: photo1
   },
   {
     id: 2,
@@ -31,7 +35,7 @@ const StoryTimeline = () => {
     title: "Love brewed over coffee ☕",
     description: "Every shared laugh, every stolen glance across the table—those little moments became the big things. You warm my heart like my favorite cup.",
     icon: Coffee,
-    imageUrl: "./src/photos/2.jpg"
+    imageUrl: photo2
   },
   {
     id: 3,
@@ -39,7 +43,7 @@ const StoryTimeline = () => {
     title: "Wings of love took flight ✈️",
     description: "Every journey with you feels like an adventure. No matter the destination, if you're with me, I’m already home.",
     icon: Plane,
-    imageUrl: "./src/photos/3.jpg"
+    imageUrl: photo3
   },
   {
     id: 4,
@@ -47,9 +51,10 @@ const StoryTimeline = () => {
     title: "Snapshots of forever 📸",
     description: "Behind every photo lies a memory I never want to forget. With you, every moment is worth capturing—because you are my favorite view.",
     icon: Camera,
-    imageUrl: "./src/photos/4.jpg"
+    imageUrl: photo4
   }
-  ];
+];
+
 
   return (
     <section ref={ref} className="py-20 bg-gradient-to-b from-slate-800 to-slate-700">
@@ -72,11 +77,10 @@ const StoryTimeline = () => {
           {/* Timeline line */}
           <motion.div
             className="absolute left-1/2 transform -translate-x-1/2 w-1 bg-gradient-to-b from-rose-400 to-pink-300 rounded-full"
-            style={{ height: '100%' }}
+            style={{ height: '100%', transformOrigin: 'top' }}
             initial={{ scaleY: 0 }}
             animate={isInView ? { scaleY: 1 } : { scaleY: 0 }}
             transition={{ duration: 2, ease: "easeOut" }}
-            style={{ transformOrigin: 'top' }}
           />
 
           {/* Timeline events */}
